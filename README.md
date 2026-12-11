@@ -1,8 +1,11 @@
 # Responsi Senior Project - Studi Kasus 1
 
 Nama : Natanael Sebastian Simanjuntak
+
 NIU : 542676
-Sesi : 11 Desember 2026  
+
+Sesi : 11 Desember 2026	
+
 Secret String :  6c32bd0f6605a63dfde3e69b8ab09611d24a3e6b2ab63b6a22598b127e7c837c20261211025426
 
 ## Checklist Responsi
